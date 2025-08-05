@@ -1,0 +1,18 @@
+spring.application.name: demo
+
+# Vertex AI Gemini Configuration
+# Note: Replace 'your-google-cloud-project-id' with your actual Google Cloud project ID
+# You'll also need to ensure that:
+# 1. The Vertex AI API is enabled in your Google Cloud project
+# 2. The application has proper authentication (service account or application default credentials)
+spring.ai.vertex.ai.project-id: hackathon2025-540
+spring.ai.vertex.ai.location: us-central1
+spring.ai.vertex.ai.gemini.model: gemini-pro
+
+# Enable the Vertex AI Gemini chat model
+spring.ai.vertex.ai.gemini.chat.enabled: true
+
+spring.shell.interactive.enabled: true
+
+logging.level.io.modelcontextprotocol.client: WARN
+logging.level.io.modelcontextprotocol.spec: WARN
